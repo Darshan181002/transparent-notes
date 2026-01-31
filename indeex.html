@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Transparent Notes – On-Screen Notes for Meetings</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A simple always-on-top transparent notes app that works like a small teleprompter during online meetings." />
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0e0e0e;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 72px 20px;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 1.1fr 1.4fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 46px;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: 34px;
+      margin-bottom: 14px;
+    }
+
+    p {
+      color: #cfcfcf;
+      font-size: 18px;
+    }
+
+    .hero-text p {
+      max-width: 560px;
+    }
+
+    .cta {
+      margin-top: 32px;
+    }
+
+    input[type="email"],
+    select {
+      padding: 14px;
+      width: 280px;
+      border-radius: 6px;
+      border: 1px solid #333;
+      background: #121212;
+      color: white;
+      font-size: 16px;
+      margin-top: 12px;
+    }
+
+    button {
+      margin-top: 16px;
+      padding: 14px 24px;
+      background: #ffffff;
+      color: #000;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .price-note {
+      margin-top: 14px;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 760px;
+      border-radius: 14px;
+      border: 1px solid #2a2a2a;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+    }
+
+    section {
+      margin-top: 110px;
+    }
+
+    ul {
+      margin-top: 18px;
+      padding-left: 18px;
+      color: #d6d6d6;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+      margin-top: 36px;
+    }
+
+    .feature-box {
+      background: #141414;
+      border: 1px solid #252525;
+      border-radius: 12px;
+      padding: 26px;
+    }
+
+    footer {
+      margin-top: 140px;
+      padding: 40px 20px;
+      text-align: center;
+      color: #777;
+      font-size: 14px;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 900px) {
+      header { grid-template-columns: 1fr; }
+      h1 { font-size: 36px; }
+      .hero-image img { max-width: 100%; }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HERO -->
+  <header>
+    <div class="hero-text">
+      <h1>
+        On-screen notes that stay visible<br>
+        while you speak.
+      </h1>
+      <p>
+        Transparent Notes is a small desktop app that works like a personal
+        teleprompter during online meetings.
+        Your notes stay on top of the screen so you can read them naturally
+        while talking — without switching windows.
+      </p>
+
+      <div class="cta">
+        <form action="https://formspree.io/f/mdazvpka" method="POST">
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <select name="willing_to_pay" required>
+            <option value="" disabled selected>
+              Would you pay $7.99/month?
+            </option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+
+          <p class="price-note">
+            Planned early access price:
+            <strong style="color:#fff;">$7.99 / month</strong>
+          </p>
+
+          <button type="submit">Join the waitlist</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="Sample-img.png" alt="Transparent Notes used during online meetings" />
+    </div>
+  </header>
+
+  <!-- STORY -->
+  <section>
+    <h2>Why Transparent Notes?</h2>
+    <p>
+        Most note-taking apps force you to switch context.
+        Transparent Notes keeps your thoughts visible while you work, study, or browse.
+    </p>
+      <ul>
+        <li>No alt-tabbing between apps</li>
+        <li>No forgotten notes buried in folders</li>
+        <li>No distractions or clutter</li>
+      </ul>
+  </section>
+
+  <!-- FEATURES -->
+  <section>
+    <h2>What It Does</h2>
+
+    <div class="features">
+      <div class="feature-box">
+        <h3>Always on Top</h3>
+        <p>Your notes stay visible above all applications during meetings.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Transparent Window</h3>
+        <p>Adjust opacity so you can read notes without blocking your screen.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Text Formatting</h3>
+        <p>Bold, italic, underline, bullets, numbering, and text colors.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Highlight Key Lines</h3>
+        <p>Change text color to emphasize important talking points.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Open Saved Files</h3>
+        <p>Open TXT, HTML, and Word files directly inside the app.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Click-Through Mode</h3>
+        <p>
+          Press <strong>Ctrl + T</strong> to make notes click-through
+          and press again to disable.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Auto-Save</h3>
+        <p>
+          Your text is saved automatically.
+          Even if you close the app by mistake, nothing is lost.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Local-first by design</h3>
+        <p>Your notes stay on your device by default.
+            Accounts are only used for licensing not for storing your data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section>
+    <h2>Who Is This For?</h2>
+    <p>
+      <strong>Students, professionals, developers, creators - anyone who thinks while working on a screen.</strong>.
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 Transparent Notes · Built for meetings and focus
+</footer>
+
+</body>
+</html>
